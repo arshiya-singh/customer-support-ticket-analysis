@@ -1,0 +1,1240 @@
+tag,tickets,group,status
+tech support,16505,,broad
+it,16325,,broad
+support,1401,,broad
+technical support,159,,broad
+performance,13374,G01,proposed
+bug,7491,G01,proposed
+feedback,7937,G02,proposed
+feature,6660,G02,proposed
+documentation,6167,G02,proposed
+security,7038,G03,proposed
+virus,826,G03,proposed
+disruption,5744,G04,proposed
+outage,4364,G04,proposed
+recovery,2494,G04,proposed
+product,2503,G05,proposed
+return,55,G05,proposed
+sales,2432,G06,proposed
+lead,361,G06,proposed
+billing,1534,G07,proposed
+payment,1267,G07,proposed
+account,737,G07,proposed
+refund,538,G07,proposed
+discrepancy,56,G07,proposed
+invoice,43,G07,proposed
+hardware,1569,G08,proposed
+connectivity,78,G08,proposed
+firmware,38,G08,proposed
+marketing,1231,G09,proposed
+strategy,637,G09,proposed
+campaign,365,G09,proposed
+growth,145,G09,proposed
+digital,141,G09,proposed
+engagement,114,G09,proposed
+brand,66,G09,proposed
+branding,52,G09,proposed
+brand visibility,28,G09,proposed
+software,1010,G10,proposed
+system,263,G10,proposed
+compatibility,212,G10,proposed
+update,159,G10,proposed
+integration,821,G11,proposed
+api,93,G11,proposed
+alert,512,G12,proposed
+training,214,G12,proposed
+notification,170,G12,proposed
+employee,87,G12,proposed
+hr,54,G12,proposed
+compliance,399,G13,proposed
+data protection,257,G13,proposed
+confidentiality,209,G13,proposed
+privacy,156,G13,proposed
+encryption,134,G13,proposed
+access control,83,G13,proposed
+medical data,82,G13,proposed
+integrity,39,G13,proposed
+availability,32,G13,proposed
+customer support,249,G14,proposed
+subscription,112,G14,proposed
+pricing,101,G14,proposed
+discount,90,G14,proposed
+promotion,47,G14,proposed
+analytics,286,G15,proposed
+data,177,G15,proposed
+financial,44,G15,proposed
+scalability,223,G16,proposed
+saas,189,G16,proposed
+project management,102,G16,proposed
+user experience,45,G16,proposed
+issue,325,G17,proposed
+error,117,G17,proposed
+system integration,32,G17,proposed
+healthcare,307,G18,proposed
+data privacy,161,G18,proposed
+patient data,48,G18,proposed
+sensitive data,29,G18,proposed
+data breach,215,G19,proposed
+vulnerability,159,G19,proposed
+firewall,78,G19,proposed
+risk,34,G19,proposed
+troubleshooting,287,G20,proposed
+configuration,111,G20,proposed
+optimization,182,G21,proposed
+data analysis,122,G21,proposed
+investment,117,G21,proposed
+finance,48,G21,proposed
+digital strategy,174,G22,proposed
+social media,124,G22,proposed
+brand growth,109,G22,proposed
+online presence,56,G22,proposed
+seo,55,G22,proposed
+content creation,26,G22,proposed
+server,227,G23,proposed
+database,106,G23,proposed
+cache,79,G23,proposed
+investigation,211,G24,proposed
+malware,113,G24,proposed
+phishing,25,G24,proposed
+digital marketing,225,G25,proposed
+brand development,78,G25,proposed
+incident,201,G26,proposed
+breach,44,G26,proposed
+unauthorized access,39,G26,proposed
+infrastructure,141,G27,proposed
+hospital,47,G27,proposed
+guidance,148,G28,proposed
+information,34,G28,proposed
+workflow,110,G29,proposed
+automation,42,G29,proposed
+service,105,G30,proposed
+cost,39,G30,proposed
+content,88,G31,proposed
+algorithm,40,G31,proposed
+data analytics,92,G32,proposed
+decision making,25,G32,proposed
+tutorial,24,,rare
+urgent,24,,rare
+case study,23,,rare
+digital campaign,23,,rare
+enhancement,22,,rare
+hospital system,22,,rare
+cyber threat,21,,rare
+online visibility,21,,rare
+process,21,,rare
+productivity,21,,rare
+risk management,21,,rare
+accuracy,20,,rare
+collaboration,20,,rare
+system security,20,,rare
+upgrade,20,,rare
+access management,19,,rare
+business,19,,rare
+business development,19,,rare
+machine learning,19,,rare
+protection,19,,rare
+campaigns,18,,rare
+content marketing,18,,rare
+digital tools,18,,rare
+audit,17,,rare
+cybersecurity,17,,rare
+setup,17,,rare
+software integration,17,,rare
+stability,17,,rare
+system restart,17,,rare
+target audience,17,,rare
+budget,16,,rare
+conflict,16,,rare
+insight,16,,rare
+patch,16,,rare
+safety,16,,rare
+server overload,16,,rare
+threat,16,,rare
+best practice,15,,rare
+coordination,15,,rare
+innovation,15,,rare
+medical,15,,rare
+dashboard,14,,rare
+data discrepancy,14,,rare
+erp,14,,rare
+investment strategy,14,,rare
+medical records,14,,rare
+sensitive information,14,,rare
+tool,14,,rare
+dataprotection,13,,rare
+investment optimization,13,,rare
+protocols,13,,rare
+resources,13,,rare
+system scan,13,,rare
+transaction,13,,rare
+customization,12,,rare
+data availability,12,,rare
+hipaa,12,,rare
+order,12,,rare
+organization,12,,rare
+project,12,,rare
+real-time,12,,rare
+replacement,12,,rare
+system error,12,,rare
+website,12,,rare
+data encryption,11,,rare
+decision,11,,rare
+digital transformation,11,,rare
+patient information,11,,rare
+reliability,11,,rare
+security measures,11,,rare
+software issue,11,,rare
+business expansion,10,,rare
+communication,10,,rare
+data access,10,,rare
+data inconsistency,10,,rare
+development,10,,rare
+device,10,,rare
+email marketing,10,,rare
+health data,10,,rare
+incident response,10,,rare
+license,10,,rare
+patient privacy,10,,rare
+policy,10,,rare
+solution,10,,rare
+system integrity,10,,rare
+tools,10,,rare
+usability,10,,rare
+certification,9,,rare
+connection,9,,rare
+creative,9,,rare
+customer,9,,rare
+driver,9,,rare
+email,9,,rare
+functionality,9,,rare
+gateway,9,,rare
+kubernetes,9,,rare
+market trend,9,,rare
+medical information,9,,rare
+password,9,,rare
+payment gateway,9,,rare
+resolution,9,,rare
+restart,9,,rare
+system cache,9,,rare
+system reboot,9,,rare
+targeting,9,,rare
+visualization,9,,rare
+browser,8,,rare
+campaign management,8,,rare
+correction,8,,rare
+critical,8,,rare
+cyberattack,8,,rare
+data leak,8,,rare
+digital campaigns,8,,rare
+digital tool,8,,rare
+financial services,8,,rare
+health,8,,rare
+healthcare data,8,,rare
+hospital infrastructure,8,,rare
+instruction,8,,rare
+investment analysis,8,,rare
+load balancing,8,,rare
+payment methods,8,,rare
+planning,8,,rare
+plugin,8,,rare
+resource,8,,rare
+review,8,,rare
+root cause,8,,rare
+system overload,8,,rare
+technical issue,8,,rare
+traffic,8,,rare
+vpn,8,,rare
+adjustment,7,,rare
+consultation,7,,rare
+data backup,7,,rare
+data issue,7,,rare
+data quality,7,,rare
+data visualization,7,,rare
+influencer,7,,rare
+installation,7,,rare
+management,7,,rare
+market trends,7,,rare
+memory,7,,rare
+messaging,7,,rare
+microservice,7,,rare
+navigation,7,,rare
+outdated,7,,rare
+outdated software,7,,rare
+process improvement,7,,rare
+reboot,7,,rare
+reconciliation,7,,rare
+regulation,7,,rare
+response,7,,rare
+revenue,7,,rare
+system vulnerability,7,,rare
+user interface,7,,rare
+advice,6,,rare
+audio,6,,rare
+content strategy,6,,rare
+conversion,6,,rare
+crm,6,,rare
+customer experience,6,,rare
+customer interaction,6,,rare
+data exposure,6,,rare
+data loss,6,,rare
+data pipeline,6,,rare
+decision-making,6,,rare
+diagnostics,6,,rare
+exchange,6,,rare
+financial loss,6,,rare
+hospital systems,6,,rare
+integration issue,6,,rare
+load,6,,rare
+log,6,,rare
+market,6,,rare
+microservices,6,,rare
+network security,6,,rare
+online advertising,6,,rare
+outdated security,6,,rare
+outlook,6,,rare
+problem,6,,rare
+real-time data,6,,rare
+recommendation,6,,rare
+reinstallation,6,,rare
+sap erp,6,,rare
+team,6,,rare
+telemedicine,6,,rare
+trend,6,,rare
+warranty,6,,rare
+android,5,,rare
+antivirus,5,,rare
+backend,5,,rare
+brand management,5,,rare
+capacity,5,,rare
+competition,5,,rare
+content development,5,,rare
+critical issue,5,,rare
+data accuracy,5,,rare
+data validation,5,,rare
+digital platform,5,,rare
+document,5,,rare
+financial institution,5,,rare
+inaccuracy,5,,rare
+issue resolution,5,,rare
+marketing agency,5,,rare
+model,5,,rare
+onboarding,5,,rare
+online,5,,rare
+outreach,5,,rare
+plan,5,,rare
+python,5,,rare
+regulations,5,,rare
+report,5,,rare
+reporting,5,,rare
+sap,5,,rare
+segmentation,5,,rare
+testing,5,,rare
+trial,5,,rare
+ui,5,,rare
+urgency,5,,rare
+user guide,5,,rare
+accounting,4,,rare
+alarm,4,,rare
+assessment,4,,rare
+audience segmentation,4,,rare
+audience targeting,4,,rare
+auditing,4,,rare
+brand engagement,4,,rare
+campaign performance,4,,rare
+challenge,4,,rare
+change,4,,rare
+consulting,4,,rare
+container,4,,rare
+cost analysis,4,,rare
+cost breakdown,4,,rare
+cyber attack,4,,rare
+diagnosis,4,,rare
+display,4,,rare
+docker,4,,rare
+expansion,4,,rare
+fee,4,,rare
+fees,4,,rare
+gcp,4,,rare
+guide,4,,rare
+inconsistency,4,,rare
+insights,4,,rare
+integration problem,4,,rare
+market growth,4,,rare
+memory leak,4,,rare
+modeling,4,,rare
+online marketing,4,,rare
+oracle,4,,rare
+outcome,4,,rare
+outdated protocol,4,,rare
+password reset,4,,rare
+patient safety,4,,rare
+permission,4,,rare
+portfolio,4,,rare
+query,4,,rare
+request,4,,rare
+research,4,,rare
+security breach,4,,rare
+security protocol,4,,rare
+security update,4,,rare
+software development kit,4,,rare
+software error,4,,rare
+software incompatibility,4,,rare
+standards,4,,rare
+synchronisation,4,,rare
+system check,4,,rare
+system compatibility,4,,rare
+system configuration,4,,rare
+system problem,4,,rare
+system slowdown,4,,rare
+system upgrade,4,,rare
+technical problem,4,,rare
+ubuntu,4,,rare
+accessibility,3,,rare
+agile,3,,rare
+application issue,3,,rare
+architecture,3,,rare
+attack,3,,rare
+authorization,3,,rare
+awareness,3,,rare
+aws,3,,rare
+cache issue,3,,rare
+caching,3,,rare
+campaign effectiveness,3,,rare
+clarification,3,,rare
+cloud-native,3,,rare
+credential,3,,rare
+data regulation,3,,rare
+data storage,3,,rare
+debugging,3,,rare
+decision support,3,,rare
+delivery,3,,rare
+diagnostic,3,,rare
+digital growth,3,,rare
+digital presence,3,,rare
+digital tactics,3,,rare
+electronics,3,,rare
+environment,3,,rare
+equipment,3,,rare
+evaluation,3,,rare
+financial data,3,,rare
+fix,3,,rare
+flexibility,3,,rare
+free trial,3,,rare
+healthcare it,3,,rare
+hospital it,3,,rare
+impact,3,,rare
+investment strategies,3,,rare
+iot,3,,rare
+it support,3,,rare
+media,3,,rare
+medical systems,3,,rare
+microsoft,3,,rare
+misconfiguration,3,,rare
+operation,3,,rare
+outdated version,3,,rare
+patient,3,,rare
+patient confidentiality,3,,rare
+plans,3,,rare
+postgresql,3,,rare
+prediction,3,,rare
+predictive analytics,3,,rare
+prevention,3,,rare
+procedure,3,,rare
+product integration,3,,rare
+rebooting,3,,rare
+recommendations,3,,rare
+resource allocation,3,,rare
+risk assessment,3,,rare
+salesforce,3,,rare
+security policy,3,,rare
+sensitive,3,,rare
+server synchronization,3,,rare
+service disruption,3,,rare
+service inquiry,3,,rare
+service restart,3,,rare
+shipment,3,,rare
+social media management,3,,rare
+speed,3,,rare
+success story,3,,rare
+system conflict,3,,rare
+system enhancement,3,,rare
+system failure,3,,rare
+system improvement,3,,rare
+system log,3,,rare
+tactics,3,,rare
+technical difficulty,3,,rare
+threat prevention,3,,rare
+usage,3,,rare
+user guidance,3,,rare
+website traffic,3,,rare
+workaround,3,,rare
+zapier,3,,rare
+access issue,2,,rare
+adobe,2,,rare
+advisory,2,,rare
+ai,2,,rare
+airtable,2,,rare
+analysis method,2,,rare
+analytics platform,2,,rare
+api integration,2,,rare
+app,2,,rare
+app issue,2,,rare
+audience engagement,2,,rare
+audience mismatch,2,,rare
+audio editing,2,,rare
+azure,2,,rare
+behavior,2,,rare
+benefits,2,,rare
+brand messaging,2,,rare
+business information,2,,rare
+business process,2,,rare
+business strategy,2,,rare
+campaign analysis,2,,rare
+cassandra,2,,rare
+cloud infrastructure,2,,rare
+cloud native,2,,rare
+cloud platform,2,,rare
+code,2,,rare
+community,2,,rare
+connection issue,2,,rare
+connection problem,2,,rare
+content issue,2,,rare
+content management,2,,rare
+conversion rate,2,,rare
+cost estimation,2,,rare
+creativity,2,,rare
+customer data,2,,rare
+customer feedback,2,,rare
+customer loyalty,2,,rare
+customer satisfaction,2,,rare
+customer targeting,2,,rare
+data error,2,,rare
+data source,2,,rare
+data traffic,2,,rare
+datapipeline,2,,rare
+dataprocessing,2,,rare
+dependency,2,,rare
+design,2,,rare
+digital application,2,,rare
+digital expansion,2,,rare
+digitalmarketing,2,,rare
+disappointment,2,,rare
+discounts,2,,rare
+driver issue,2,,rare
+drupal,2,,rare
+e-signature,2,,rare
+emergency,2,,rare
+emr,2,,rare
+external service,2,,rare
+failure,2,,rare
+fehler,2,,rare
+financial organization,2,,rare
+indexing,2,,rare
+industry trend,2,,rare
+integration error,2,,rare
+interaction,2,,rare
+internal review,2,,rare
+intrusion detection,2,,rare
+issue analysis,2,,rare
+issue investigation,2,,rare
+knowledge base,2,,rare
+large dataset,2,,rare
+long-term commitment,2,,rare
+malfunction,2,,rare
+market analysis,2,,rare
+market expansion,2,,rare
+marketing automation,2,,rare
+medical devices,2,,rare
+medical documentation,2,,rare
+medicaldata,2,,rare
+microsoft dynamics,2,,rare
+mitigation,2,,rare
+netzwerk,2,,rare
+offer,2,,rare
+online initiative,2,,rare
+packages,2,,rare
+partnership,2,,rare
+platform integration,2,,rare
+platform issue,2,,rare
+platform update,2,,rare
+predictive,2,,rare
+predictive modeling,2,,rare
+price,2,,rare
+printer,2,,rare
+problem-solving,2,,rare
+product line,2,,rare
+product promotion,2,,rare
+progress,2,,rare
+purchase,2,,rare
+quality,2,,rare
+redis,2,,rare
+reprocessing,2,,rare
+resource management,2,,rare
+response time,2,,rare
+router,2,,rare
+saas platform,2,,rare
+safety measures,2,,rare
+sdk,2,,rare
+search engine,2,,rare
+security improvement,2,,rare
+security solutions,2,,rare
+sensitive resource,2,,rare
+service improvement,2,,rare
+service issue,2,,rare
+service package,2,,rare
+service plan,2,,rare
+setup fee,2,,rare
+sluggishness,2,,rare
+smart home,2,,rare
+software bug,2,,rare
+software fehler,2,,rare
+software version,2,,rare
+software vulnerability,2,,rare
+softwareintegration,2,,rare
+softwareupdate,2,,rare
+solutions,2,,rare
+specification,2,,rare
+standard,2,,rare
+support request,2,,rare
+swap,2,,rare
+switch,2,,rare
+system analysis,2,,rare
+system delay,2,,rare
+system diagnostics,2,,rare
+system driver,2,,rare
+system optimization,2,,rare
+system protection,2,,rare
+system requirements,2,,rare
+system stability,2,,rare
+system synchronization,2,,rare
+system version,2,,rare
+tech,2,,rare
+technical,2,,rare
+technical assistance,2,,rare
+technical tools,2,,rare
+technique,2,,rare
+threat detection,2,,rare
+ticket,2,,rare
+tool support,2,,rare
+toolset,2,,rare
+touchscreen,2,,rare
+unresolved,2,,rare
+user impact,2,,rare
+validation,2,,rare
+verification,2,,rare
+virtual meeting,2,,rare
+visual,2,,rare
+webhook,2,,rare
+windows,2,,rare
+abrechnungssystem,1,,rare
+access difficulty,1,,rare
+access log,1,,rare
+access restriction,1,,rare
+accessmanagement,1,,rare
+activecampaign,1,,rare
+ad segment,1,,rare
+ad spend,1,,rare
+admin,1,,rare
+advanced tools,1,,rare
+advertisement,1,,rare
+advertising budget,1,,rare
+algorithm change,1,,rare
+algorithm update,1,,rare
+analysis capability,1,,rare
+analysis platform,1,,rare
+anleitung,1,,rare
+app update,1,,rare
+approach,1,,rare
+ar,1,,rare
+audience insights,1,,rare
+audience reach,1,,rare
+audience segment,1,,rare
+benefit,1,,rare
+billing period,1,,rare
+bluetooth,1,,rare
+brand campaigns,1,,rare
+brand enhancement,1,,rare
+brand marketing,1,,rare
+brand presence,1,,rare
+brand promotion,1,,rare
+brand recognition,1,,rare
+brand strategy,1,,rare
+brandexpansion,1,,rare
+browser cache,1,,rare
+browser compatibility,1,,rare
+budget reallocation,1,,rare
+bulk purchase,1,,rare
+business analysis,1,,rare
+business improvement,1,,rare
+business objectives,1,,rare
+business operation,1,,rare
+business operations,1,,rare
+business performance,1,,rare
+business planning,1,,rare
+cache clear,1,,rare
+cache clearing,1,,rare
+cache problem,1,,rare
+caching issue,1,,rare
+calibration,1,,rare
+campaign delay,1,,rare
+campaign optimization,1,,rare
+campaign strategy,1,,rare
+cancellation,1,,rare
+capability,1,,rare
+challenges,1,,rare
+cisco ios,1,,rare
+client engagement,1,,rare
+client support,1,,rare
+cloud saas,1,,rare
+cloud service,1,,rare
+cloud services,1,,rare
+cloud software,1,,rare
+code deployment,1,,rare
+competitive edge,1,,rare
+competitiveness,1,,rare
+compromise,1,,rare
+concern,1,,rare
+confidential data,1,,rare
+container services,1,,rare
+containment,1,,rare
+content growth,1,,rare
+content review,1,,rare
+content revision,1,,rare
+content variation,1,,rare
+contract,1,,rare
+control,1,,rare
+corrective action,1,,rare
+cost details,1,,rare
+cost management,1,,rare
+cost plan,1,,rare
+"crash,performance,outage,disruption,recovery,server,dataprocessing",1,,rare
+creative content,1,,rare
+credential reset,1,,rare
+credential security,1,,rare
+credentials,1,,rare
+credit card,1,,rare
+critical incident,1,,rare
+custom plan,1,,rare
+customer guidance,1,,rare
+customer inquiry,1,,rare
+customer journey,1,,rare
+customer value,1,,rare
+cyber,1,,rare
+cyber threats,1,,rare
+data accessibility,1,,rare
+data analysis tool,1,,rare
+data damage,1,,rare
+data entry,1,,rare
+data exchange,1,,rare
+data format,1,,rare
+data handling,1,,rare
+data leakage,1,,rare
+data monitoring,1,,rare
+data overload,1,,rare
+data platform,1,,rare
+data reconciliation,1,,rare
+data refresh,1,,rare
+data retrieval,1,,rare
+data sync,1,,rare
+data tools,1,,rare
+data-driven decision,1,,rare
+dataleak,1,,rare
+dataloss,1,,rare
+datarobot,1,,rare
+datenanalyse,1,,rare
+dependencies,1,,rare
+device integration,1,,rare
+device security,1,,rare
+difficulty,1,,rare
+digital advertising,1,,rare
+digital branding,1,,rare
+digital channel,1,,rare
+digital channels,1,,rare
+digital footprint,1,,rare
+digital initiatives,1,,rare
+digital integration,1,,rare
+digital platforms,1,,rare
+digital resources,1,,rare
+digital services,1,,rare
+digital signature,1,,rare
+digital space,1,,rare
+discord,1,,rare
+discussion,1,,rare
+dispute,1,,rare
+"disruption,it",1,,rare
+documentatio,1,,rare
+documentations,1,,rare
+documentatoin,1,,rare
+downgrade,1,,rare
+downtime,1,,rare
+dslr,1,,rare
+e-commerce,1,,rare
+editing,1,,rare
+effort,1,,rare
+email campaign,1,,rare
+endpoint,1,,rare
+endpoint security,1,,rare
+enterprise,1,,rare
+error fix,1,,rare
+error resolution,1,,rare
+escalation,1,,rare
+expense,1,,rare
+expertise,1,,rare
+exploitation,1,,rare
+exposure,1,,rare
+external attack,1,,rare
+external device,1,,rare
+features,1,,rare
+feeedback,1,,rare
+fehlerbehebung,1,,rare
+financial analysis,1,,rare
+financial assistance,1,,rare
+financial decision,1,,rare
+financial firm,1,,rare
+financial goals,1,,rare
+financial industry,1,,rare
+financial issue,1,,rare
+financial optimization,1,,rare
+financial planning,1,,rare
+financial reporting,1,,rare
+financial risk,1,,rare
+financial sector,1,,rare
+financial strategy,1,,rare
+financial support,1,,rare
+financial systems,1,,rare
+fine tuning,1,,rare
+firewall assessment,1,,rare
+forecast,1,,rare
+frequency,1,,rare
+funktionalität,1,,rare
+gaming pcs,1,,rare
+gateway issue,1,,rare
+glitch,1,,rare
+goals,1,,rare
+good practice,1,,rare
+google keep,1,,rare
+google nest wifi,1,,rare
+guidelines,1,,rare
+h2o.ai,1,,rare
+hadoop,1,,rare
+halted,1,,rare
+hardware conflict,1,,rare
+health it,1,,rare
+health sector,1,,rare
+healthcare security,1,,rare
+healthcare system,1,,rare
+healthcare technology,1,,rare
+healthit,1,,rare
+high priority,1,,rare
+high return,1,,rare
+hospital data,1,,rare
+hospital environment,1,,rare
+hospital management,1,,rare
+hospital network,1,,rare
+hospital networks,1,,rare
+hospital orders,1,,rare
+hospital records,1,,rare
+hospital security,1,,rare
+hospital solution,1,,rare
+hospitalinfrastructure,1,,rare
+hospitalsystem,1,,rare
+immediate action,1,,rare
+industry standard,1,,rare
+industry standards,1,,rare
+industry trends,1,,rare
+influencer partnerships,1,,rare
+influencers,1,,rare
+information management,1,,rare
+information privacy,1,,rare
+infrastructure management,1,,rare
+infrastruktur,1,,rare
+initiative,1,,rare
+injury,1,,rare
+ink,1,,rare
+input issue,1,,rare
+inspection,1,,rare
+instability,1,,rare
+instructions,1,,rare
+integration challenges,1,,rare
+interface,1,,rare
+interference,1,,rare
+internet,1,,rare
+intrusion,1,,rare
+investment analysis tool,1,,rare
+investment analytics,1,,rare
+investment data analytics,1,,rare
+investment decision,1,,rare
+invoice generation,1,,rare
+invoicing,1,,rare
+issueresolution,1,,rare
+keras,1,,rare
+kernel,1,,rare
+kunde,1,,rare
+leadership,1,,rare
+limitation,1,,rare
+linux,1,,rare
+log analysis,1,,rare
+log issue,1,,rare
+log rollback,1,,rare
+long-term,1,,rare
+low priority,1,,rare
+loyalty,1,,rare
+macos,1,,rare
+magento,1,,rare
+major,1,,rare
+manual,1,,rare
+market awareness,1,,rare
+market development,1,,rare
+marketing activity,1,,rare
+marketing challenges,1,,rare
+marketing strategy,1,,rare
+marketing team,1,,rare
+media management,1,,rare
+media platforms,1,,rare
+medical product,1,,rare
+medical sector,1,,rare
+medical support,1,,rare
+medical system,1,,rare
+medicalinformation,1,,rare
+methodology,1,,rare
+metrics,1,,rare
+microsoft sql server,1,,rare
+misalignment,1,,rare
+misclassification,1,,rare
+mobile,1,,rare
+modern technology,1,,rare
+mysql,1,,rare
+network disruption,1,,rare
+networking,1,,rare
+neustart,1,,rare
+node.js,1,,rare
+nutzung,1,,rare
+office equipment,1,,rare
+ongoing charge,1,,rare
+online engagement,1,,rare
+online growth,1,,rare
+online interaction,1,,rare
+online payment,1,,rare
+online security,1,,rare
+operational,1,,rare
+operational efficiency,1,,rare
+opportunity,1,,rare
+organizational change,1,,rare
+organizational development,1,,rare
+organizational requirements,1,,rare
+organizational structure,1,,rare
+os,1,,rare
+outdated content,1,,rare
+outdated encryption,1,,rare
+outdated procedures,1,,rare
+outdated systems,1,,rare
+outlook account,1,,rare
+overload,1,,rare
+overview,1,,rare
+package,1,,rare
+partitioning,1,,rare
+partnerships,1,,rare
+patient care,1,,rare
+patientdata,1,,rare
+patientprivacy,1,,rare
+pattern,1,,rare
+payment method,1,,rare
+payment options,1,,rare
+payment plan,1,,rare
+payment plans,1,,rare
+payment system,1,,rare
+"performance,bug,disruption,security",1,,rare
+"performance,disruption,it,tech support",1,,rare
+"performance,disruption,outage,monitoring,analysis",1,,rare
+"performance,disruption,outage,support,integration",1,,rare
+"performance,disruption,support",1,,rare
+"performance,feature,documentation,feedback",1,,rare
+"performance,outage,disruption,recovery,marketing,agentur,analyse",1,,rare
+"performance,security,feature,documentation",1,,rare
+php,1,,rare
+platform compatibility,1,,rare
+platform insight,1,,rare
+platform optimization,1,,rare
+platform security,1,,rare
+platforms,1,,rare
+platformupdate,1,,rare
+plattform,1,,rare
+portfolio management,1,,rare
+portfolio optimization,1,,rare
+portfolio return,1,,rare
+potential consequence,1,,rare
+pre-sale,1,,rare
+prediction error,1,,rare
+pricing information,1,,rare
+priority,1,,rare
+process automation,1,,rare
+process challenge,1,,rare
+process integration,1,,rare
+process optimization,1,,rare
+process update,1,,rare
+procurement,1,,rare
+product advice,1,,rare
+product improvement,1,,rare
+product platform,1,,rare
+product portfolio,1,,rare
+productivity tools,1,,rare
+productpromotion,1,,rare
+project planning,1,,rare
+projectmanagement,1,,rare
+promotional,1,,rare
+promotional offer,1,,rare
+prompt response,1,,rare
+pytorch,1,,rare
+query optimization,1,,rare
+raid,1,,rare
+rapid resolution,1,,rare
+rapidminer,1,,rare
+re-training,1,,rare
+reach,1,,rare
+real-time analytics,1,,rare
+real-time insight,1,,rare
+real-time insights,1,,rare
+real-time monitoring,1,,rare
+reassessment,1,,rare
+rebranding,1,,rare
+records,1,,rare
+refinement,1,,rare
+regulatory,1,,rare
+regulatory compliance,1,,rare
+reinforcement,1,,rare
+relationship,1,,rare
+report generation,1,,rare
+report issue,1,,rare
+reputation,1,,rare
+reputational,1,,rare
+resource bottleneck,1,,rare
+restart issue,1,,rare
+results,1,,rare
+risk exposure,1,,rare
+robustness,1,,rare
+ruby on rails,1,,rare
+safeguarding,1,,rare
+safety measure,1,,rare
+safety patch,1,,rare
+satisfaction,1,,rare
+scaling,1,,rare
+scan,1,,rare
+scanner,1,,rare
+screen sharing,1,,rare
+security alert,1,,rare
+security best practices,1,,rare
+security enhancement,1,,rare
+security features,1,,rare
+security incident,1,,rare
+security management,1,,rare
+security patch,1,,rare
+security practice,1,,rare
+security protocols,1,,rare
+security solution,1,,rare
+security standards,1,,rare
+security vulnerability,1,,rare
+"security,it,tech support",1,,rare
+"security,it,tech support,data privacy,regulation,patient data,threat prevention",1,,rare
+"security,outage,disruption,recovery,it,tech support",1,,rare
+securityaudit,1,,rare
+sensitivedata,1,,rare
+sensitivity,1,,rare
+server restart,1,,rare
+service breakdown,1,,rare
+service cache,1,,rare
+service capacity,1,,rare
+service connection,1,,rare
+service impact,1,,rare
+service log,1,,rare
+service offerings,1,,rare
+service optimization,1,,rare
+service options,1,,rare
+service packages,1,,rare
+service quality,1,,rare
+service request,1,,rare
+services,1,,rare
+shipping,1,,rare
+shopping behavior,1,,rare
+shopware,1,,rare
+skill development,1,,rare
+slow response,1,,rare
+slowdown,1,,rare
+smart thermostat,1,,rare
+smartsheet,1,,rare
+soc,1,,rare
+social media marketing,1,,rare
+software development,1,,rare
+software enhancement,1,,rare
+software konflikt,1,,rare
+software limitation,1,,rare
+software malfunction,1,,rare
+software patch,1,,rare
+software problem,1,,rare
+software product,1,,rare
+software support,1,,rare
+software tools,1,,rare
+software upgrade,1,,rare
+software version mismatch,1,,rare
+softwareconflict,1,,rare
+softwareerror,1,,rare
+softwareproblem,1,,rare
+sound,1,,rare
+spotify,1,,rare
+sprint,1,,rare
+sql,1,,rare
+status update,1,,rare
+storage,1,,rare
+strategy improvement,1,,rare
+subversion,1,,rare
+success,1,,rare
+support available,1,,rare
+support inquiry,1,,rare
+suspicious activity,1,,rare
+sync,1,,rare
+sync issue,1,,rare
+synchronization error,1,,rare
+system alert,1,,rare
+system application,1,,rare
+system availability,1,,rare
+system bottleneck,1,,rare
+system breach,1,,rare
+system calibration,1,,rare
+system capacity,1,,rare
+system challenge,1,,rare
+system congestion,1,,rare
+system connector,1,,rare
+system details,1,,rare
+system downtime,1,,rare
+system guidance,1,,rare
+system implementation,1,,rare
+system inconsistency,1,,rare
+system instability,1,,rare
+system investigation,1,,rare
+system load,1,,rare
+system outage,1,,rare
+system patch,1,,rare
+system resilience,1,,rare
+system slowness,1,,rare
+system software update,1,,rare
+system tracking,1,,rare
+system troubleshooting,1,,rare
+system usage,1,,rare
+system überlastung,1,,rare
+systemaccess,1,,rare
+systemausfall,1,,rare
+systemrestart,1,,rare
+systemsecurity,1,,rare
+systemslowdown,1,,rare
+systemvulnerability,1,,rare
+target,1,,rare
+tariff plan,1,,rare
+task assignment,1,,rare
+team collaboration,1,,rare
+team management,1,,rare
+team organization,1,,rare
+tech sector,1,,rare
+technical malfunction,1,,rare
+technical requirement,1,,rare
+technical specification,1,,rare
+technicalsupport,1,,rare
+techniques,1,,rare
+technology sector,1,,rare
+technology support,1,,rare
+telehealth,1,,rare
+test version,1,,rare
+third party tool,1,,rare
+third-party,1,,rare
+third-party application,1,,rare
+threat analysis,1,,rare
+threat evaluation,1,,rare
+threat protection,1,,rare
+threatprevention,1,,rare
+ticket management,1,,rare
+tier,1,,rare
+timeline,1,,rare
+timely,1,,rare
+tips,1,,rare
+tool integration,1,,rare
+tool investment,1,,rare
+traffic surge,1,,rare
+transaction log,1,,rare
+trends,1,,rare
+ui/ux,1,,rare
+understanding,1,,rare
+unforeseen,1,,rare
+unintentional,1,,rare
+update issue,1,,rare
+urgent action,1,,rare
+usb,1,,rare
+user,1,,rare
+user conflict,1,,rare
+user friendly,1,,rare
+user interaction,1,,rare
+user management,1,,rare
+user manual,1,,rare
+user support,1,,rare
+user troubleshooting,1,,rare
+utility,1,,rare
+validation error,1,,rare
+vendor support,1,,rare
+version,1,,rare
+version mismatch,1,,rare
+video,1,,rare
+violation,1,,rare
+visual design,1,,rare
+visuals,1,,rare
+vr headset,1,,rare
+warning,1,,rare
+webpage,1,,rare
+website issue,1,,rare
+website optimization,1,,rare
+whitepaper,1,,rare
+wi-fi,1,,rare
+wi-fi security,1,,rare
+windows 10,1,,rare
+workshop,1,,rare
+network,3693,,unmatched
+maintenance,1162,,unmatched
+crash,1044,,unmatched
+login,263,,unmatched
+backup,249,,unmatched
+software update,195,,unmatched
+assistance,143,,unmatched
+platform,129,,unmatched
+customer service,93,,unmatched
+improvement,69,,unmatched
+software conflict,54,,unmatched
+technology,54,,unmatched
+data integration,52,,unmatched
+efficiency,52,,unmatched
+data integrity,50,,unmatched
+analysis,47,,unmatched
+audience,43,,unmatched
+customer engagement,43,,unmatched
+implementation,42,,unmatched
+synchronization,42,,unmatched
+software compatibility,41,,unmatched
+system update,41,,unmatched
+best practices,39,,unmatched
+access,37,,unmatched
+agency,37,,unmatched
+cloud,37,,unmatched
+brand awareness,35,,unmatched
+deployment,34,,unmatched
+monitoring,34,,unmatched
+advertising,33,,unmatched
+brand expansion,33,,unmatched
+data processing,33,,unmatched
+system issue,33,,unmatched
+data security,31,,unmatched
+protocol,31,,unmatched
+information security,30,,unmatched
+effectiveness,28,,unmatched
+visibility,28,,unmatched
+application,26,,unmatched
+authentication,26,,unmatched
+business growth,26,,unmatched
+data synchronization,26,,unmatched
+data management,25,,unmatched
+delay,25,,unmatched
+inquiry,25,,unmatched

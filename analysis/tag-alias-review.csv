@@ -1,0 +1,72 @@
+source_tag,english_suggestion,kind,decision,notes,de_tickets,en_tickets,english_suggestion_exists
+abrechnungssystem,billing system,translation,new_label,More specific than billing or payment system.,1,0,False
+anleitung,instructions,translation,needs_review,Guide is also plausible; the ticket concerns platform usage.,1,0,True
+datenanalyse,data analysis,translation,propose,Direct translation.,1,0,True
+fehler,error,translation,propose,General term; bug is narrower.,2,0,True
+fehlerbehebung,troubleshooting,translation,needs_review,Error resolution is also plausible; diagnosis and fixing are not identical.,1,0,True
+funktionalität,functionality,translation,propose,Direct translation.,1,0,True
+infrastruktur,infrastructure,translation,propose,Direct translation.,1,0,True
+kunde,customer,translation,propose,Direct translation.,1,0,True
+netzwerk,network,translation,propose,Direct translation.,2,0,True
+neustart,restart,translation,propose,Do not infer which device or system restarted.,1,0,True
+nutzung,usage,translation,propose,Do not narrow to system usage without stronger evidence.,1,0,True
+plattform,platform,translation,propose,Direct translation.,1,0,True
+software fehler,software error,translation,propose,Keeps the software-specific scope.,2,0,True
+software konflikt,software conflict,translation,propose,Direct translation.,1,0,True
+system überlastung,system overload,translation,propose,Direct translation.,1,0,True
+systemausfall,system outage,translation,needs_review,System failure is also plausible; keep separate until confirmed.,1,0,True
+accessmanagement,access management,english_alias,propose,"Spelling, formatting, or wording variant.",0,1,True
+brandexpansion,brand expansion,english_alias,propose,"Spelling, formatting, or wording variant.",0,1,True
+cache clear,cache clearing,english_alias,propose,"Spelling, formatting, or wording variant.",1,0,True
+cloud native,cloud-native,english_alias,propose,"Spelling, formatting, or wording variant.",1,1,True
+cyber attack,cyberattack,english_alias,propose,"Spelling, formatting, or wording variant.",0,4,True
+dataleak,data leak,english_alias,propose,"Spelling, formatting, or wording variant.",1,0,True
+dataloss,data loss,english_alias,propose,"Spelling, formatting, or wording variant.",1,0,True
+datapipeline,data pipeline,english_alias,propose,"Spelling, formatting, or wording variant.",2,0,True
+dataprocessing,data processing,english_alias,propose,"Spelling, formatting, or wording variant.",1,1,True
+dataprotection,data protection,english_alias,propose,"Spelling, formatting, or wording variant.",4,9,True
+data sync,data synchronization,english_alias,propose,"Spelling, formatting, or wording variant.",1,0,True
+decision-making,decision making,english_alias,propose,"Spelling, formatting, or wording variant.",5,1,True
+documentatio,documentation,english_alias,propose,"Spelling, formatting, or wording variant.",0,1,True
+documentations,documentation,english_alias,propose,"Spelling, formatting, or wording variant.",0,1,True
+documentatoin,documentation,english_alias,propose,"Spelling, formatting, or wording variant.",0,1,True
+feeedback,feedback,english_alias,propose,"Spelling, formatting, or wording variant.",1,0,True
+healthit,health it,english_alias,propose,"Spelling, formatting, or wording variant.",0,1,True
+hospitalinfrastructure,hospital infrastructure,english_alias,propose,"Spelling, formatting, or wording variant.",0,1,True
+hospitalsystem,hospital system,english_alias,propose,"Spelling, formatting, or wording variant.",0,1,True
+hospital systems,hospital system,english_alias,propose,"Spelling, formatting, or wording variant.",2,4,True
+issueresolution,issue resolution,english_alias,propose,"Spelling, formatting, or wording variant.",1,0,True
+medicaldata,medical data,english_alias,propose,"Spelling, formatting, or wording variant.",1,1,True
+medicalinformation,medical information,english_alias,propose,"Spelling, formatting, or wording variant.",1,0,True
+patientdata,patient data,english_alias,propose,"Spelling, formatting, or wording variant.",1,0,True
+patientprivacy,patient privacy,english_alias,propose,"Spelling, formatting, or wording variant.",0,1,True
+platformupdate,platform update,english_alias,propose,"Spelling, formatting, or wording variant.",1,0,True
+productpromotion,product promotion,english_alias,propose,"Spelling, formatting, or wording variant.",1,0,True
+projectmanagement,project management,english_alias,propose,"Spelling, formatting, or wording variant.",1,0,True
+sensitivedata,sensitive data,english_alias,propose,"Spelling, formatting, or wording variant.",0,1,True
+softwareconflict,software conflict,english_alias,propose,"Spelling, formatting, or wording variant.",1,0,True
+softwareerror,software error,english_alias,propose,"Spelling, formatting, or wording variant.",1,0,True
+softwareintegration,software integration,english_alias,propose,"Spelling, formatting, or wording variant.",2,0,True
+softwareproblem,software problem,english_alias,propose,"Spelling, formatting, or wording variant.",1,0,True
+softwareupdate,software update,english_alias,propose,"Spelling, formatting, or wording variant.",1,1,True
+synchronisation,synchronization,english_alias,propose,"Spelling, formatting, or wording variant.",4,0,True
+systemrestart,system restart,english_alias,propose,"Spelling, formatting, or wording variant.",1,0,True
+systemsecurity,system security,english_alias,propose,"Spelling, formatting, or wording variant.",0,1,True
+systemslowdown,system slowdown,english_alias,propose,"Spelling, formatting, or wording variant.",1,0,True
+systemvulnerability,system vulnerability,english_alias,propose,"Spelling, formatting, or wording variant.",1,0,True
+tech support,technical support,english_alias,propose,"Spelling, formatting, or wording variant.",6908,9597,True
+technicalsupport,technical support,english_alias,propose,"Spelling, formatting, or wording variant.",1,0,True
+threatprevention,threat prevention,english_alias,propose,"Spelling, formatting, or wording variant.",0,1,True
+"crash,performance,outage,disruption,recovery,server,dataprocessing",,compound,needs_review,Contains several labels; splitting is a separate cleanup decision.,1,0,False
+"disruption,it",,compound,needs_review,Contains several labels; splitting is a separate cleanup decision.,1,0,False
+"performance,bug,disruption,security",,compound,needs_review,Contains several labels; splitting is a separate cleanup decision.,1,0,False
+"performance,disruption,it,tech support",,compound,needs_review,Contains several labels; splitting is a separate cleanup decision.,0,1,False
+"performance,disruption,outage,monitoring,analysis",,compound,needs_review,Contains several labels; splitting is a separate cleanup decision.,0,1,False
+"performance,disruption,outage,support,integration",,compound,needs_review,Contains several labels; splitting is a separate cleanup decision.,1,0,False
+"performance,disruption,support",,compound,needs_review,Contains several labels; splitting is a separate cleanup decision.,1,0,False
+"performance,feature,documentation,feedback",,compound,needs_review,Contains several labels; splitting is a separate cleanup decision.,1,0,False
+"performance,outage,disruption,recovery,marketing,agentur,analyse",,compound,needs_review,Contains several labels; splitting is a separate cleanup decision.,1,0,False
+"performance,security,feature,documentation",,compound,needs_review,Contains several labels; splitting is a separate cleanup decision.,1,0,False
+"security,it,tech support",,compound,needs_review,Contains several labels; splitting is a separate cleanup decision.,0,1,False
+"security,it,tech support,data privacy,regulation,patient data,threat prevention",,compound,needs_review,Contains several labels; splitting is a separate cleanup decision.,0,1,False
+"security,outage,disruption,recovery,it,tech support",,compound,needs_review,Contains several labels; splitting is a separate cleanup decision.,0,1,False
