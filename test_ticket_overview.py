@@ -1,3 +1,4 @@
+import json
 from pathlib import Path
 
 import pandas as pd
@@ -68,7 +69,7 @@ def test_streamlit_overview_filters_and_reset():
     first_queue = app.dataframe[0].value.iloc[0]
     assert first_queue.to_dict() == {
         "Queue": "Technical Support", "Total tickets": 8362,
-        "High-priority tickets": 4900, "High-priority share": "58.6%",
+        "High-priority tickets": 4900, "High-priority share": pytest.approx(4900 / 8362),
     }
 
     app.multiselect(key="filter_queue").set_value(["Technical Support"]).run()
@@ -76,7 +77,18 @@ def test_streamlit_overview_filters_and_reset():
     assert [metric.value for metric in app.metric] == ["8,362", "4,900", "58.6%"]
     assert len(app.get("plotly_chart")) == 4
 
-    app.button[0].click().run()
+    app.button(key="reset_filters").click().run()
     assert not app.exception
     assert app.multiselect(key="filter_queue").value == []
     assert app.metric[0].value == "28,587"
+
+
+def test_queue_high_priority_share_sorts_numerically_and_displays_as_percent():
+    app = AppTest.from_file(str(Path(__file__).with_name("app.py"))).run()
+    assert not app.exception
+    table = app.dataframe[0]
+    share = "High-priority share"
+    assert pd.api.types.is_float_dtype(table.value[share])
+    assert table.value.sort_values(share)["Queue"].tolist()[:2] == ["Human Resources", "General Inquiry"]
+    assert table.value.sort_values(share, ascending=False)["Queue"].iloc[0] == "Service Outages and Maintenance"
+    assert json.loads(table.proto.columns)[share]["type_config"]["format"] == "percent"

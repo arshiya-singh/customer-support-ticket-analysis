@@ -57,8 +57,12 @@ def cached_data(
     return tickets, canonicalize_tags(build_tag_index(tickets), aliases)
 
 
+def set_explorer_page(page: int) -> None:
+    st.session_state["explorer_page"] = page
+
+
 def reset_page() -> None:
-    st.session_state["explorer_page"] = 1
+    set_explorer_page(1)
 
 
 def clear_chart_selections() -> None:
@@ -106,8 +110,12 @@ def render_queue_workload(tickets: pd.DataFrame) -> list[str]:
     selected = selected_bars(figure, "queues")
     table = stats.reset_index()[["queue", "total", "high", "high_share"]]
     table.columns = ["Queue", "Total tickets", "High-priority tickets", "High-priority share"]
-    table["High-priority share"] = table["High-priority share"].map("{:.1%}".format)
-    st.dataframe(table, hide_index=True, width="stretch")
+    st.dataframe(
+        table,
+        hide_index=True,
+        width="stretch",
+        column_config={"High-priority share": st.column_config.NumberColumn(format="percent")},
+    )
     return selected
 
 
@@ -158,6 +166,35 @@ def render_common_topics(
     return selected_bars(figure, "topics")
 
 
+def render_pagination(page: int, pages: int) -> None:
+    if pages <= 1:
+        return
+
+    # Show the endpoints and a small window around the current page.
+    start = max(1, min(page - 1, pages - 2))
+    visible_pages = sorted({1, pages, *range(start, min(start + 3, pages + 1))})
+    with st.container(horizontal=True, horizontal_alignment="center", vertical_alignment="center"):
+        st.button(
+            "‹", key="explorer_prev", help="Previous page", disabled=page == 1,
+            on_click=set_explorer_page, args=(page - 1,),
+        )
+        previous = 0
+        for number in visible_pages:
+            if number - previous > 1:
+                st.text("…")
+            st.button(
+                str(number), key=f"explorer_go_{number}",
+                type="primary" if number == page else "secondary",
+                help=f"Current page: {number}" if number == page else f"Go to page {number}",
+                on_click=set_explorer_page, args=(number,),
+            )
+            previous = number
+        st.button(
+            "›", key="explorer_next", help="Next page", disabled=page == pages,
+            on_click=set_explorer_page, args=(page + 1,),
+        )
+
+
 def render_explorer(
     tickets: pd.DataFrame, tag_index: pd.DataFrame, area_index: pd.DataFrame
 ) -> None:
@@ -168,9 +205,10 @@ def render_explorer(
         return
 
     pages = ceil(len(matches) / PAGE_SIZE)
-    if st.session_state.get("explorer_page", 1) > pages:
+    page = st.session_state.get("explorer_page", 1)
+    if not 1 <= page <= pages:
         reset_page()
-    page = st.number_input("Page", min_value=1, max_value=pages, step=1, key="explorer_page")
+        page = 1
     start = (page - 1) * PAGE_SIZE
     visible = matches.iloc[start:start + PAGE_SIZE]
     st.caption(f"Showing {start + 1:,}–{start + len(visible):,} of {len(matches):,} tickets")
@@ -180,14 +218,21 @@ def render_explorer(
     listing["language"] = listing["language"].replace(LANGUAGES)
     listing.insert(0, "Ticket #", listing.index + 1)
     listing.columns = ["Ticket #", "Subject", "Queue", "Priority", "Type", "Language"]
-    st.dataframe(listing, hide_index=True, width="stretch")
-
-    ticket_id = st.selectbox(
-        "Open a ticket on this page", visible.index.tolist(), index=None,
-        format_func=lambda index: f"{index + 1:,} · {listing.at[index, 'Subject']}",
+    st.caption("Select a row to open its ticket below.")
+    # A selection is a row position, so give a different set of results a new key.
+    row_key = "explorer_rows_" + ",".join(map(str, listing.index))
+    selection = st.dataframe(
+        listing, hide_index=True, width="stretch", key=row_key,
+        on_select="rerun", selection_mode="single-row",
     )
-    if ticket_id is not None:
-        ticket = visible.loc[ticket_id]
+    render_pagination(page, pages)
+
+    if selection.selection.rows:
+        # Streamlit reports the position in the original table, even when sorted.
+        position = selection.selection.rows[0]
+        ticket = visible.iloc[position]
+        ticket_id = ticket.name
+        st.subheader(f"Ticket #{ticket_id + 1:,}")
         st.text(format_ticket_text(listing.at[ticket_id, "Subject"]))
         areas = area_index.loc[area_index["ticket_id"].eq(ticket_id), "area"].unique()
         st.text("Business areas: " + (", ".join(sorted(areas)) if len(areas) else "Unclassified"))
@@ -229,7 +274,7 @@ def main() -> None:
     with st.sidebar:
         st.header("Filters")
         st.caption("Leave a filter empty to include all values.")
-        st.button("Reset filters", on_click=reset_filters)
+        st.button("Reset filters", key="reset_filters", on_click=reset_filters)
         selections = {}
         for field, label in FILTERS.items():
             options = sorted(tickets[field].dropna().unique().tolist())

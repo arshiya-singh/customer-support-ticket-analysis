@@ -94,9 +94,15 @@ def test_format_ticket_text_preserves_unicode_and_other_escapes():
     assert format_ticket_text("Existing\nline break") == "Existing\nline break"
 
 
+def select_ticket_row(app: AppTest, position: int) -> None:
+    table = app.dataframe[1]
+    app.session_state[table.key] = {"selection": {"rows": [position], "columns": [], "cells": []}}
+    app.run()
+
+
 def test_dashboard_renders_escaped_newline_in_ticket_details():
     app = AppTest.from_file(str(Path(__file__).with_name("app.py"))).run()
-    app.selectbox[0].set_value(0).run()
+    select_ticket_row(app, 0)
     assert not app.exception
     assert any("\n" in text.value and r"\n" not in text.value for text in app.text)
 
@@ -106,7 +112,7 @@ def test_dashboard_filters_by_canonical_tag_and_displays_raw_label():
     app.multiselect(key="filter_tag").set_value(["technical support"]).run()
     assert not app.exception
     assert app.metric[0].value == "16,665"
-    app.selectbox[0].set_value(1).run()
+    select_ticket_row(app, 0)
     assert not app.exception
     assert any(item.value.startswith("Original tags:") and "Tech Support" in item.value for item in app.text)
     assert any(item.value.casefold().startswith("canonical tags:") and "technical support" in item.value.casefold() for item in app.text)
@@ -119,14 +125,18 @@ def test_dashboard_tag_filter_and_ticket_explorer():
     assert app.metric[0].value == "13,374"
     assert app.dataframe[1].value.shape[0] == 25
 
-    app.number_input(key="explorer_page").set_value(2).run()
+    app.button(key="explorer_go_2").click().run()
     assert not app.exception
     assert any("Showing 26–50 of 13,374 tickets" in item.value for item in app.caption)
-    first_id = int(app.dataframe[1].value.iloc[0]["Ticket #"]) - 1
-    app.selectbox[0].set_value(first_id).run()
+    expected_ticket = int(app.dataframe[1].value.iloc[2]["Ticket #"])
+    select_ticket_row(app, 2)
     assert not app.exception
+    assert any(item.value == f"Ticket #{expected_ticket:,}" for item in app.subheader)
     assert "**Customer message**" in [element.value for element in app.markdown]
     assert "**Support reply**" in [element.value for element in app.markdown]
+
+    app.button(key="explorer_prev").click().run()
+    assert "**Customer message**" not in [element.value for element in app.markdown]
 
     app.text_input(key="ticket_search").set_value("[impossible search 83095]").run()
     assert not app.exception
@@ -135,4 +145,21 @@ def test_dashboard_tag_filter_and_ticket_explorer():
 
     app.text_input(key="ticket_search").set_value("").run()
     assert not app.exception
-    assert app.number_input(key="explorer_page").value == 1
+    assert app.session_state["explorer_page"] == 1
+    assert app.button(key="explorer_prev").proto.disabled
+
+
+def test_explorer_pagination_arrows_and_last_page():
+    app = AppTest.from_file(str(Path(__file__).with_name("app.py"))).run()
+    assert app.button(key="explorer_prev").proto.disabled
+    assert any(element.value == "…" for element in app.text)
+
+    app.button(key="explorer_next").click().run()
+    assert any("Showing 26–50" in item.value for item in app.caption)
+    app.button(key="explorer_prev").click().run()
+    assert any("Showing 1–25" in item.value for item in app.caption)
+
+    app.button(key="explorer_go_1144").click().run()
+    assert not app.exception
+    assert any("Showing 28,576–28,587" in item.value for item in app.caption)
+    assert app.button(key="explorer_next").proto.disabled
